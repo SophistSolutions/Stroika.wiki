@@ -1,1 +1,3 @@
-Welcome to the Stroika wiki!
+# Stroika
+
+## [Doxygen documentation](https://sophistsolutions.github.io/Stroika/)
