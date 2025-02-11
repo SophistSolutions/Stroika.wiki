@@ -1,3 +1,3 @@
 # Stroika
 
-## [Doxygen documentation](https://sophistsolutions.github.io/Stroika/)
+## [Latest Doxygen documentation](https://sophistsolutions.github.io/Stroika/)
